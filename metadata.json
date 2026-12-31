@@ -1,0 +1,6 @@
+{
+  "name": "Sketch to Image",
+  "description": "One UI inspired AI drawing studio that transforms freehand sketches into 5 stylized images using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
